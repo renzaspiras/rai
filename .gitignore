@@ -2,3 +2,6 @@ bin
 .env
 *.o
 test
+
+rai
+rai.o
